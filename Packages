@@ -314,16 +314,16 @@ Author: moxuan1121
 Name: ProcessGuardian
 
 Package: com.moxuan.regionshot
-Version: 0.8.5-roothide
+Version: 0.8.6-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1396
+Installed-Size: 1312
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan.regionshot_0.8.5-roothide_iphoneos-arm64e.deb
-Size: 324384
-MD5sum: e36986ca903f310faa7e95bec3cbb457
-SHA1: 91c33f1561eeacac5314f4cad5de6087beaaf77b
-SHA256: f938952b6ebd0b5b0a42caac983be7d0bc501dbf8d34836fcdecf5542573d7ce
+Filename: debs/com.moxuan.regionshot_0.8.6-roothide_iphoneos-arm64e.deb
+Size: 308818
+MD5sum: 587680b9aee5767302bc82bcca6bd014
+SHA1: bdf460573c60a1ac315e99e028072842f1ae5590
+SHA256: 214125d8d49df3039b504a18f4bda934285c83641a3b2c1da5c49b0a709ee92c
 Section: Tweaks
 Description: Lightweight floating region screenshots for iOS 15.6.
 Author: moxuan
