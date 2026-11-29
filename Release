@@ -1,24 +1,24 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Sun, 29 Nov 2026 01:34:44 +0000
+Date: Sun, 29 Nov 2026 01:48:28 +0000
 Description: 墨轩插件源 · 仅适配 iOS 15 RootHide
 Label:                墨轩插件源
 Origin:                墨轩插件源
 Suite: stable
 MD5Sum:
- fc1bc6f00f4154787ae1f7cddbbc349c            21446 Packages
- faa57ac753f2c74d3348edff74844ab1             7012 Packages.bz2
- 8fd4b926d35ee8cc9839a659bad290e2             7596 Packages.gz
+ bfd5462df6892c502a1a482e794585ac            21446 Packages
+ bdfd30aedebed080170bfb14a6ddff62             7006 Packages.bz2
+ 9ed5052fb522d776bce7fd4f36ba70ee             7596 Packages.gz
 SHA1:
- de119bf188cc6f4a3652652c58f61da2a744f82b            21446 Packages
- 228dbe0d15309f730464a4af214eed659d6d631e             7012 Packages.bz2
- 5b37c74f077738bc112bf9e33f1fc4977cb76e71             7596 Packages.gz
+ 78494a03a0f5be5782c3159b606872ffcb3bc892            21446 Packages
+ 39538a4be41cbdf5eb7086e5eb66443094881e9f             7006 Packages.bz2
+ 974b2957a1da3273890bc8a06d8c9053372e2750             7596 Packages.gz
 SHA256:
- da1c6bfb48b044a31f0525f11cd4423fdb9bb87670053546efbf12a44d5d3582            21446 Packages
- cff6c5db6bf1bf4cfcf1ba5759d740c862013c43a712ba9a1ab66f4244b9a2ea             7012 Packages.bz2
- dbefc525c1d0cec016d1f26b5933e6d3db4de07fb15e55b6f5695fcbf81b2420             7596 Packages.gz
+ 3a14cf45e68cefb635e3a929459662dc6ed45c1d58a07dea73c703d5115ef41f            21446 Packages
+ 90f6eed170d9cd5e7d4cb98f3f6c6b13787292e9275fe70c7c482d2effaa3918             7006 Packages.bz2
+ c8e465a847c9d900c226bfd2404f35c5d1fcece1aa844d78220ee6f2cb4c8cea             7596 Packages.gz
 SHA512:
- a2fc35f6b2cd15d10ff20ede612e80e7908d26075e9f587838afefa1385824707d1980c8624f815d080c40ddc9edfe57e6cad76bd1f51cc4a5f6c2272fd8fe62            21446 Packages
- 3ffd16641c0851e2191677f79773690e422b63e2ffac52da5b0bbe0a27ceaf402614f6f85c5486d7314c9908931919b95c01e1d2ff98ce118c3362fb580c831a             7012 Packages.bz2
- 2f9757a1af2c66391dbb169d4c09020156f061d50817ab3e0dead84f6b5d5a6922486d2758a17016a86f23f619314dae116eb962b5f12f41f46212227ffdfcf1             7596 Packages.gz
+ 77837bf99f545caed19e48fbf273805a36a0a6d83426dc800daa1386760c2e4c0a7732a3b0a1a5ef9cf6f3a61eab1a6c5e765e88dd93c65a5b0a61eed7cb0a48            21446 Packages
+ e4fd8290a424a0b2edfa709c8cb1016b6d7855bceaa8d963e4adaaf9fff255f4624aa67b0985d6ad3fb7662df7791cd48948e61a9740d1736d27d747116242e6             7006 Packages.bz2
+ 8aa46400c056a01333289a75eb982242bfbd4706fa8e34a5463e5ab0a16d388d9845d01b0b7a1c9e406c6e850f1678519b48743f8e4891a10793aeccbe4cbca6             7596 Packages.gz
