@@ -30,7 +30,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.8.9"
+          "text": "0.9.4"
         },
         {
           "class": "DepictionTableTextView",
