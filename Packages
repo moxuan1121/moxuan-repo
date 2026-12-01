@@ -486,6 +486,23 @@ Description: Makes newer websites work and look modern in Safari on iOS 15. Adds
 Author: T4MAG0
 Name: SafariModernizer
 
+Package: org.coolstar.sileo
+Version: 2.5.1-15.1
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/org.coolstar.sileo_2.5.1-15.1_iphoneos-arm64e.deb
+Size: 3075212
+MD5sum: deccd2085e862f720d432895ad3bc309
+SHA1: ced5f98c5f9d5ff82a5d5f219f895b945e1ec0a7
+SHA256: 92a24ff1ad723be3b1962b81debf7bd57e61b7a53311d0ad4f46407a66e8e73f
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+
 Package: com.moxuan.repo.notice
 Version: 1.0
 Architecture: iphoneos-arm64e
