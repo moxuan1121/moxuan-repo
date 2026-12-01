@@ -380,18 +380,18 @@ Author: moxuan1121
 Name: 扫码直开Safari
 
 Package: com.moxuan.sileo
-Version: 2.5.1-15.16
+Version: 2.5.1-15.17
 Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: org.coolstar.sileo, org.mlgm.sileo
 Replaces: org.coolstar.sileo, org.mlgm.sileo
-Provides: org.coolstar.sileo (= 2.5.1-15.16)
-Filename: debs/com.moxuan.sileo_2.5.1-15.16_iphoneos-arm64e.deb
-Size: 3159768
-MD5sum: 3342805f336922b02400fe64ceb91140
-SHA1: 090efd9b27bea2ad9f13c6aaf355c66f699b625b
-SHA256: 64819d2215dae6dfcf754705e785acd9fe41bc415ec30996d4429206ea73e340
+Provides: org.coolstar.sileo (= 2.5.1-15.17)
+Filename: debs/com.moxuan.sileo_2.5.1-15.17_iphoneos-arm64e.deb
+Size: 3157140
+MD5sum: 5ad109f0f88b9e11cc8d7a80ac5c076a
+SHA1: 88af3e2096cc238951c75a29b276e90c2d9e5852
+SHA256: c8354a01d2a55f7ede162ca1c6968d30fb8ac22c7ecec02ed9717a1f6d00816b
 Section: Packaging
 Description: A modern APT package manager frontend
 Author: Amy While <me@anamy.gay>
