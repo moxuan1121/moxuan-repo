@@ -314,22 +314,38 @@ Author: moxuan1121
 Name: ProcessGuardian
 
 Package: com.moxuan.regionshot
-Version: 0.9.10-roothide
+Version: 0.9.11-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1364
+Installed-Size: 1328
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan.regionshot_0.9.10-roothide_iphoneos-arm64e.deb
-Size: 319494
-MD5sum: 5c85b053dc46bd58c2b5cf969cd1edf7
-SHA1: e01c6dbafbb990a846ed3662d0147e1606bd1f4e
-SHA256: 1cbc4faadc02fe87469e215ebc85915a1df53407966aaf0eb50b0a799f429278
+Filename: debs/com.moxuan.regionshot_0.9.11-roothide_iphoneos-arm64e.deb
+Size: 310204
+MD5sum: ddcb4656dc304126e01e3543df92497c
+SHA1: a2773ff2ad0ec2957800987f2b2ad88b41216970
+SHA256: 3b2da551d930a62653eb0e5935f68a5c745c30458646a316050c2bbb17692ad3
 Section: Tweaks
 Description: Lightweight floating region screenshots for iOS 15.6.
 Author: moxuan
 Name: RegionShot
 Icon: https://moxuan1121.github.io/moxuan-repo/depictions/regionshot/icon.png
 SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/regionshot/depiction.json
+
+Package: com.moxuan.returntosend
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
+Filename: debs/com.moxuan.returntosend_0.1.0_iphoneos-arm64e.deb
+Size: 4044
+MD5sum: c780498e724a3cadb3901f1134058ee3
+SHA1: 184ef44fdaa4d04324d521ed8bf3ba204d9af7a1
+SHA256: a1cb3cb4a23677971a03df876390d530ba2a1c3211a710db03450ea0c879819c
+Section: Tweaks
+Description: 信息（iMessage/短信）输入框里按键盘回车键直接发送，不再换行；键盘回车键显示为“发送”。拼音组字时回车照常上屏，粘贴多行文字不受影响。通知里快速回复同样生效。无设置，安装即生效。
+Author: moxuan1121
+Name: 回车发送
 
 Package: com.moxuan.scantosafari
 Version: 1.0.2
