@@ -313,6 +313,22 @@ Description: iOS process priority, memory limits and adaptive CPU monitoring
 Author: moxuan1121
 Name: ProcessGuardian
 
+Package: com.moxuan.quietnotify
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
+Filename: debs/com.moxuan.quietnotify_1.0.0_iphoneos-arm64e.deb
+Size: 2976
+MD5sum: 5f440eedc18e4b79c2f6e0aeb7dcbdd0
+SHA1: 5e0e0438ec6b8cda8a51fd675afbcd6997381e24
+SHA256: 2a3e054e64a0145235e506a5db19bed5d319ecc6db2f1122c2f13eee73189d66
+Section: Tweaks
+Description: 熄屏时来通知不点亮屏幕。
+Author: moxuan1121
+Name: 静默通知
+
 Package: com.moxuan.regionshot
 Version: 0.9.11-roothide
 Architecture: iphoneos-arm64e
