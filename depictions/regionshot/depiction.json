@@ -30,7 +30,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.9.10"
+          "text": "0.9.10-roothide"
         },
         {
           "class": "DepictionTableTextView",
