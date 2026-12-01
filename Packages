@@ -522,6 +522,24 @@ Description: Swipe right within the right half of the status bar for a system sc
 Author: moxuan1121
 Name: RightStatusShot
 
+Package: com.nan.bindfs
+Version: 0.7.4
+Architecture: iphoneos-arm64e
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Depends: firmware (>> 14.0), preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: mobilesubstrate (= 999)
+Filename: debs/com.nan.bindfs_0.7.4_iphoneos-arm64e.deb
+Size: 51068
+MD5sum: ee765fb96489dd6c01300de146d6b5b2
+SHA1: 1a03d3a72dfad916ceb2ceae4c65292e22d78261
+SHA256: abc1d631d841ddfe8072f21e4311ddc22e293aed7d8cd2f3602ddf7bde9232df
+Section: System
+Description: bindfs 挂载工具
+Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+Name: mount_bindfs
+Sileodepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+
 Package: com.t4mag0.safarimodernizer
 Version: 1.0.1-6
 Architecture: iphoneos-arm64e
