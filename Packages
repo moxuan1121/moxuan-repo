@@ -347,6 +347,26 @@ Description: 系统“扫码器”扫到网址后直接在 Safari 打开，不�
 Author: moxuan1121
 Name: 扫码直开Safari
 
+Package: com.moxuan.sileo
+Version: 2.5.1-15.4
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: org.coolstar.sileo, org.mlgm.sileo
+Replaces: org.coolstar.sileo, org.mlgm.sileo
+Provides: org.coolstar.sileo (= 2.5.1-15.4)
+Filename: debs/com.moxuan.sileo_2.5.1-15.4_iphoneos-arm64e.deb
+Size: 3083452
+MD5sum: 92c9a2e82a398d9481b957b13ac9499e
+SHA1: 7f9d21e4ff5a2565d25d0c5a54597c53fb09cb63
+SHA256: 68d78b7fa136f318c64f86c4b7b64c7cb6fce84837065224b26f586096158393
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+
 Package: com.moxuan.wcpulselite
 Version: 0.1.12
 Architecture: iphoneos-arm64e
@@ -485,23 +505,6 @@ Section: Tweaks
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Author: T4MAG0
 Name: SafariModernizer
-
-Package: org.coolstar.sileo
-Version: 2.5.1-15.3
-Architecture: iphoneos-arm64e
-Maintainer: Amy While <me@anamy.gay>
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/org.coolstar.sileo_2.5.1-15.3_iphoneos-arm64e.deb
-Size: 3077240
-MD5sum: 5ccda2eda92d9a47acc2e3983243cffc
-SHA1: 2e874e4d6c4ca9d35b29d857c4a75df865466fbc
-SHA256: ba530c561ef98006cc4c0ee7668edb4372ee7902fdeec6b0f7f88bdf7db4727f
-Section: Packaging
-Description: A modern APT package manager frontend
-Author: Amy While <me@anamy.gay>
-Icon: https://getsileo.app/img/icon.png
-Name: Sileo
-Sileodepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: com.moxuan.repo.notice
 Version: 1.0
