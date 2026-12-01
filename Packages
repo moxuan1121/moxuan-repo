@@ -487,15 +487,15 @@ Author: T4MAG0
 Name: SafariModernizer
 
 Package: org.coolstar.sileo
-Version: 2.5.1-15.2
+Version: 2.5.1-15.3
 Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/org.coolstar.sileo_2.5.1-15.2_iphoneos-arm64e.deb
-Size: 3076820
-MD5sum: e797bf5e0c09afeaa74c5ab285ebbe00
-SHA1: a911a7773dfe2711d822855bf4f4c37fdf5ebec3
-SHA256: a241df697342b031cad4ebc29d12a3655d095fe29755c5a478e5c5a4694f121c
+Filename: debs/org.coolstar.sileo_2.5.1-15.3_iphoneos-arm64e.deb
+Size: 3077240
+MD5sum: 5ccda2eda92d9a47acc2e3983243cffc
+SHA1: 2e874e4d6c4ca9d35b29d857c4a75df865466fbc
+SHA256: ba530c561ef98006cc4c0ee7668edb4372ee7902fdeec6b0f7f88bdf7db4727f
 Section: Packaging
 Description: A modern APT package manager frontend
 Author: Amy While <me@anamy.gay>
