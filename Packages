@@ -85,6 +85,22 @@ Description: iOS 15 roothide 侧边手柄快捷面板 ShortcutPanel
 Author: mox1121
 Name: ShortcutPanel
 
+Package: com.moxuan.alookquickexit
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 172
+Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
+Filename: debs/com.moxuan.alookquickexit_1.0.3_iphoneos-arm64e.deb
+Size: 6884
+MD5sum: f4410c7b300aaa91e4eef356fb88da9d
+SHA1: 59f15138c7e305f05d95d161c35b4198b360cdea
+SHA256: 8e3fc6a68795bf5d548d6bf86ca04461736b51b07be6f940f05e4a6d7274adea
+Section: Tweaks
+Description: Alook 浏览器文件管理首页及各文件夹的底部工具栏「+」左边多一个 ✕，点一下直接关闭文件管理回到网页，不用一层层返回。无设置，安装即生效。
+Author: moxuan1121
+Name: Alook文件管理一键退出
+
 Package: com.moxuan.appdata
 Version: 2.0.47
 Architecture: iphoneos-arm64e
