@@ -118,6 +118,22 @@ Description: Global CPU overload watchdog for applications and daemons.
 Author: moxuan1121
 Name: CPUOverloadKiller
 
+Package: com.moxuan.dyliteslim
+Version: 0.7.5
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 340
+Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
+Filename: debs/com.moxuan.dyliteslim_0.7.5_iphoneos-arm64e.deb
+Size: 60532
+MD5sum: aab56d2dc6f9e0878957fe2876e28541
+SHA1: 209d85c68f9bf88e2edd7b88f3a2ee0c88338217
+SHA256: 9f16df3ea045caf1a3f63bdad52e2e4011547169461ed7d20a081a40f9abe3ad
+Section: Tweaks
+Description: 抖音极速版省电精简：暂停性能监控帧率检测、隐藏弹幕、避开 H.266 视频格式（免软解）、暂停磁盘占用统计、规则引擎正则缓存、退到后台暂停播放、暂停直播性能采样、关闭小程序预加载、关闭画质增强（超分/锐化/模糊背景）、限制预加载、可选最高 720p、可选拦截性能监控上报，附带耗电诊断日志。另有可选（默认关）：推荐流不出直播、关闭直播礼物特效、关闭金币任务、画面最高 30 帧。开关在抖音「设置」→「极速版精简」。
+Author: moxuan1121
+Name: 抖音极速版精简
+
 Package: com.moxuan.fontchange
 Version: 1.2.2
 Architecture: iphoneos-arm64e
