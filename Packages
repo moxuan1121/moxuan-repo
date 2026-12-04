@@ -51,6 +51,22 @@ Description: Redirects Safari URL opens to Reynard browser. Toggle in Settings.
 Author: guacforlife
 Name: ReynardDefault
 
+Package: com.iosdump.memorycontrol
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 764
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/com.iosdump.memorycontrol_1.3_iphoneos-arm64e.deb
+Size: 90688
+MD5sum: ebe6e88a604e6154e71459195a0689cd
+SHA1: e82554927773d1448260e4eaf21e3e5274a5a26a
+SHA256: be33873b9334e0bc6fc9f12722a352fc1ef9e126766dbb1eb8bb0a709f887ca3
+Section: Tweaks
+Description: iOS 14-17 进程内存与优先级调整
+Author: iosdump
+Name: MemoryControlX
+
 Package: com.mox1121.shortcutpanel
 Version: 1.0.2
 Architecture: iphoneos-arm64e
