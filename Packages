@@ -517,18 +517,18 @@ Author: moxuan1121
 Name: clipboard
 
 Package: com.moxuan1121.jpcallerid
-Version: 0.9.17
+Version: 0.9.18
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 392
 Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
 Conflicts: com.moxuan1121.nocallkitjump
 Replaces: com.moxuan1121.nocallkitjump
-Filename: debs/com.moxuan1121.jpcallerid_0.9.17_iphoneos-arm64e.deb
-Size: 79228
-MD5sum: fd64f7fb09a48687d39cf7f8cbbbbcec
-SHA1: d60c0d82ae68fbc3c657465d0982b4cc385bdafe
-SHA256: d898340b826987effac7e7328e5f6b7990ab48edfe4e8d8076390a2883fc76c9
+Filename: debs/com.moxuan1121.jpcallerid_0.9.18_iphoneos-arm64e.deb
+Size: 78972
+MD5sum: 2ee81e061756868970d0309e14a07fe5
+SHA1: b8be25e9fc462d0e4a50e6885df3d4261e1312bb
+SHA256: 0bb1ad7a4dcb7332126a36c4da7a0a264652b6d4b6aa862a04d02f748ba47fb0
 Section: Tweaks
 Description: 日本号码来电显示店名：陌生号码来电时，在来电界面和通话记录的号码下方显示查到的事业者名或骚扰提示（telnavi / Google 地图 / ivry / LUFT TEL / jpnumber）；通话记录「陌生号码」分栏；可按国家区号拦截海外来电、拦截未显示号码；接听网络电话后不跳转 App（已合并 NoCallKitJump）；通话录音（含 CallKit 网络电话），挂断时询问是否保存。
 Author: moxuan1121
