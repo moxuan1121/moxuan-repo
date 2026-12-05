@@ -18,6 +18,23 @@ Name: CocoaTop
 Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
 Depends: firmware (>= 15.0), firmware (<< 16.0)
 
+Package: com.crctdd.dasx
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 88
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), firmware (<< 16.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/com.crctdd.dasx_0.0.3_iphoneos-arm64e.deb
+Size: 5556
+MD5sum: 48a258524eb8b2835a3cd7adf72cec73
+SHA1: ddb9a25df5f8af163b0273da072d876eb79e0df6
+SHA256: 6eb3d53530f23405ffa66516100f9ff5457546e3d50c206d05541ff3b0abf1ed
+Section: Tweaks
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: DasX
+
 Package: com.dvntm.lsnoswipe
 Version: 0.0.3-1
 Architecture: iphoneos-arm64e
@@ -86,18 +103,18 @@ Author: mox1121
 Name: ShortcutPanel
 
 Package: com.moxuan.alookquickexit
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 172
 Depends: firmware (>= 15.0), mobilesubstrate, firmware (<< 16.0)
-Filename: debs/com.moxuan.alookquickexit_1.0.3_iphoneos-arm64e.deb
-Size: 6884
-MD5sum: f4410c7b300aaa91e4eef356fb88da9d
-SHA1: 59f15138c7e305f05d95d161c35b4198b360cdea
-SHA256: 8e3fc6a68795bf5d548d6bf86ca04461736b51b07be6f940f05e4a6d7274adea
+Filename: debs/com.moxuan.alookquickexit_1.0.4_iphoneos-arm64e.deb
+Size: 7512
+MD5sum: 5704082116819376c3f7e182138ee39c
+SHA1: f43d9ac965e6f7f62956a2d10229825f6ec76ab3
+SHA256: b55f37df566660a9b7303bf674fb16ab5a1893059e188781ed4202dabf6d3c71
 Section: Tweaks
-Description: Alook 浏览器文件管理首页及各文件夹的底部工具栏「+」左边多一个 ✕，点一下直接关闭文件管理回到网页，不用一层层返回。无设置，安装即生效。
+Description: Alook 浏览器文件管理首页、各文件夹（「+」左边）及打开文件的页面（最右侧按钮左边），底部工具栏多一个 ✕，点一下直接关闭文件管理回到网页，不用一层层返回。无设置，安装即生效。
 Author: moxuan1121
 Name: Alook文件管理一键退出
 
@@ -327,17 +344,17 @@ Author: moxuan
 Name: Myrtle Minimal Unified
 
 Package: com.moxuan.parallelx
-Version: 0.1.0~alpha470
+Version: 0.1.0~alpha473
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 1400
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix, com.moxuan.moxuansplit, com.moxuan.swipeback
-Filename: debs/com.moxuan.parallelx_0.1.0~alpha470_iphoneos-arm64e.deb
-Size: 374120
-MD5sum: ca3b1c96343cd3b5aa85250e81906a2e
-SHA1: b022dc4bdb83bb71cadaee5df68c4015881bbdc2
-SHA256: 7e465616b4b2be8384a192fa45da5ef4743b3a00dd4d021d0e276b93eb5244d4
+Filename: debs/com.moxuan.parallelx_0.1.0~alpha473_iphoneos-arm64e.deb
+Size: 377636
+MD5sum: 01511c62d72fa9ccce2cb2e7e64ff55b
+SHA1: 267d12d83aabb4c6639386da3ff7a98497478dc4
+SHA256: 60e8ae7ce55c4ef8ed20345a9cfa871f9c84aac64f3268bbfda68b1b39509f26
 Section: Tweaks
 Description: Minimal iOS 15 RootHide floating app window with a Swift side panel.
 Author: moxuan
