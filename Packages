@@ -344,17 +344,17 @@ Author: moxuan
 Name: Myrtle Minimal Unified
 
 Package: com.moxuan.parallelx
-Version: 0.1.0~alpha474
+Version: 0.1.0~alpha475
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1400
+Installed-Size: 1416
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix, com.moxuan.moxuansplit, com.moxuan.swipeback
-Filename: debs/com.moxuan.parallelx_0.1.0~alpha474_iphoneos-arm64e.deb
-Size: 377612
-MD5sum: 14182c5b5d5386764d0480cb912416d6
-SHA1: 83c2e5389ebff9f979056702e07ab8321764806e
-SHA256: 8397f2292f5be50bd3feee27553b7cce6a08b84660195464b2fbd55d01ead468
+Filename: debs/com.moxuan.parallelx_0.1.0~alpha475_iphoneos-arm64e.deb
+Size: 379020
+MD5sum: bd660c6ef6e05a4b6027b91c9133bfb1
+SHA1: b036bd155a4239bc5eeabb95c6e612e7d644f20f
+SHA256: c606e656cee44bf0499d8e7249e4ed20aa8e4da803872c4e3e536fe254791603
 Section: Tweaks
 Description: Minimal iOS 15 RootHide floating app window with a Swift side panel.
 Author: moxuan
