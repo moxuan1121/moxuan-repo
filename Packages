@@ -534,16 +534,16 @@ Icon: https://moxuan1121.github.io/moxuan-repo/depictions/choicy/icon.png
 SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/choicy/depiction.json
 
 Package: com.moxuan1121.clipboard
-Version: 0.2.1
+Version: 0.3.0
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 612
 Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan1121.clipboard_0.2.1_iphoneos-arm64e.deb
-Size: 76008
-MD5sum: f4ff302429440f36e3c5e5618ddad3a6
-SHA1: e28f25aeb1ba5305424a1efa25e5ca4b720a9aea
-SHA256: 3eb812270ad262d6d09040cf26b7be64f58a3588055092b8d65c2af97f5e94ef
+Filename: debs/com.moxuan1121.clipboard_0.3.0_iphoneos-arm64e.deb
+Size: 77548
+MD5sum: c2e2c3e3afb9aff2e9ed54c0fcc20d49
+SHA1: 4ee56ed01296af8f35498c91280d93f8341cb0de
+SHA256: 73b008e82e1048a61e4c53ae975d798758a63dee8b8a9563a79b4838d9bb6515
 Section: Tweaks
 Description: iOS 15 剪贴板历史，保存文字和图片，支持自动粘贴。
 Author: moxuan1121
