@@ -200,6 +200,24 @@ Author: moxuan1121
 Name: FontChange
 
 Package: com.moxuan.icon110
+Version: 1.4.23~beta8
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 212
+Depends: firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: com.wkk.iconshadow
+Replaces: com.wkk.iconshadow
+Filename: debs/com.moxuan.icon110_1.4.23~beta8_iphoneos-arm64e.deb
+Size: 22310
+MD5sum: 12907c4e9c81c83f4bc9e925fc3cae16
+SHA1: 5d495cbf446ddb8d4235e48055b8984e1658e150
+SHA256: ba950861215db51ca8ee547e621552f4a1fcc996bfa19d0259d5d57293ceb354
+Section: Tweaks
+Description: 110% icons with stable integrated icon shadows, smooth transitions, hidden labels and page dots, plus transparent Dock and folder backgrounds.
+Author: moxuan1121
+Name: Icon 110%
+
+Package: com.moxuan.icon110
 Version: 1.4.24~beta2+iconglass30badge5perf2
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
