@@ -397,7 +397,7 @@ Description: Minimal iOS 15 RootHide floating app window with a Swift side panel
 Author: moxuan
 Name: ParallelX
 Icon: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/icon.png
-SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json?v=0.1.0~alpha504
 
 Package: com.moxuan.processguardian
 Version: 0.1.30~limits
