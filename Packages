@@ -135,6 +135,24 @@ Description: 长按图标管理应用数据
 Author: Fouad Raheb
 Name: AppData
 
+Package: com.moxuan.apppriority.lite
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: moxuan1121
+Installed-Size: 440
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, firmware (<< 16.0)
+Conflicts: com.moxuan.apppriority
+Replaces: com.moxuan.apppriority
+Filename: debs/com.moxuan.apppriority.lite_1.0.1_iphoneos-arm64e.deb
+Size: 70968
+MD5sum: a2f6754dd35b485cb1f326724b3afe4d
+SHA1: 5dde5d404da39a725e9f13bf01571181c808517b
+SHA256: 646e459697de621f5700790ddae6118c58c40e066415bebbb650464842f804ad
+Section: Tweaks
+Description: AppPriority 精简版：后台 N 秒冻结、允许冷冻后台档应用、冷冻后保后台、进程优先级(Nice)，只记重要日志（安装后需重启用户空间）
+Author: moxuan1121
+Name: AppPriority Lite
+
 Package: com.moxuan.battery27
 Version: 0.2.3
 Architecture: iphoneos-arm64e
