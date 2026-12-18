@@ -23,7 +23,7 @@ Version: 0.0.3
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 88
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: cn.zqbb.stopautolaunchapps
 Filename: debs/com.crctdd.dasx_0.0.3_iphoneos-arm64e.deb
 Size: 5556
@@ -40,7 +40,7 @@ Version: 0.0.4-1
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.dvntm.lsnoswipe_0.0.4-1_iphoneos-arm64e.deb
 Size: 4794
 MD5sum: ac6442bd66006b8be36f82c29d1033ac
@@ -56,7 +56,7 @@ Version: 1.5.0-5
 Architecture: iphoneos-arm64e
 Maintainer: guacforlife
 Installed-Size: 364
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.guacforlife.reynarddefault_1.5.0-5_iphoneos-arm64e.deb
 Size: 25892
 MD5sum: 2d57c7340853a8ceed286b92c8e49f78
@@ -73,7 +73,7 @@ Version: 1.3
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 764
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.iosdump.memorycontrol_1.3_iphoneos-arm64e.deb
 Size: 90688
 MD5sum: ebe6e88a604e6154e71459195a0689cd
@@ -89,7 +89,7 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: mox1121
 Installed-Size: 600
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.xcxiao.bottomcontrolx, com.ichitaso.bottomcontrolx
 Replaces: com.xcxiao.bottomcontrolx, com.ichitaso.bottomcontrolx
 Filename: debs/com.mox1121.shortcutpanel_1.0.2_iphoneos-arm64e.deb
@@ -140,7 +140,7 @@ Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 440
-Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
+Depends: firmware (>= 15.0), preferenceloader
 Conflicts: com.moxuan.apppriority
 Replaces: com.moxuan.apppriority
 Filename: debs/com.moxuan.apppriority.lite_1.0.1_iphoneos-arm64e.deb
@@ -175,7 +175,7 @@ Version: 1.0.12
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 476
-Depends: roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.moxuan.cpuoverloadkiller_1.0.12_iphoneos-arm64e.deb
 Size: 70954
 MD5sum: 3ef1c72c6aeec1ae1e5e0ba4e1b170ca
@@ -326,14 +326,14 @@ Section: Tweaks
 Description: Kayoko 键盘侠版，长按文字打开键盘侠分词；mlgm 基于「乌龙工作室」版进行二次修改
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/kayoko.png
-Name: Kayoko键盘�
+Name: Kayoko键盘��
 
 Package: com.moxuan.keyboardaccio15
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.moxuan.keyboardaccio15_1.0.0_iphoneos-arm64e.deb
 Size: 3620
 MD5sum: 981735aa7ecd314ecf08279bea246382
@@ -349,7 +349,7 @@ Version: 0.15.2-fixed
 Architecture: iphoneos-arm64e
 Maintainer: you
 Installed-Size: 92
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: cn.example.kbedittoolbar (<= 0.8.7-fixed)
 Replaces: cn.example.kbedittoolbar (<= 0.8.7-fixed)
 Filename: debs/com.moxuan.keyboardx_0.15.2-fixed_iphoneos-arm64e.deb
@@ -367,7 +367,7 @@ Version: 0.5.3.10+m1.4.1.1
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 13805
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.m4fn3.myrtle, com.local.myrtleswitcherfix
 Replaces: com.m4fn3.myrtle, com.local.myrtleswitcherfix
 Filename: debs/com.moxuan.myrtleswitcherfix_0.5.3.10+m1.4.1.1_iphoneos-arm64e.deb
@@ -385,7 +385,7 @@ Version: 0.1.0~alpha501
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 1416
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix, com.moxuan.moxuansplit, com.moxuan.swipeback
 Filename: debs/com.moxuan.parallelx_0.1.0~alpha501_iphoneos-arm64e.deb
 Size: 377690
@@ -404,7 +404,7 @@ Version: 0.1.30~limits
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 396
-Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
+Depends: firmware (>= 15.0), preferenceloader
 Filename: debs/com.moxuan.processguardian_0.1.30~limits_iphoneos-arm64e.deb
 Size: 67698
 MD5sum: aac8d89a104696fa62d387dd3ceb4868
@@ -436,7 +436,7 @@ Version: 0.9.18-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 1380
-Depends: mobilesubstrate, preferenceloader
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: debs/com.moxuan.regionshot_0.9.18-roothide_iphoneos-arm64e.deb
 Size: 319576
 MD5sum: dfba4bd03a9a406c9e4800f4b6b04c91
@@ -485,7 +485,7 @@ Package: com.moxuan.sileo
 Version: 2.5.1-15.29
 Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1, firmware (>= 15.0)
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Conflicts: org.coolstar.sileo, org.mlgm.sileo
 Replaces: org.coolstar.sileo, org.mlgm.sileo
 Provides: org.coolstar.sileo (= 2.5.1-15.29)
@@ -522,7 +522,7 @@ Version: 0.1.12
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
 Installed-Size: 256
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.moxuan.wcpulselite_0.1.12_iphoneos-arm64e.deb
 Size: 30696
 MD5sum: fb8ed24694f58dcf841f3e893db7adbc
@@ -538,7 +538,7 @@ Version: 1.5.4-8
 Architecture: iphoneos-arm64e
 Maintainer: opa334&moxuan1121
 Installed-Size: 1120
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.opa334.choicy
 Replaces: com.opa334.choicy
 Filename: debs/com.moxuan1121.choicy_1.5.4-8_iphoneos-arm64e.deb
@@ -594,7 +594,7 @@ Version: 1.1.10
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 172
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.moxuan1121.powerbuttonhooks, com.lclrc.squidgesture
 Replaces: com.moxuan1121.powerbuttonhooks
 Filename: debs/com.moxuan1121.powerbutton_1.1.10_iphoneos-arm64e.deb
@@ -612,7 +612,7 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 72
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.moxuan1121.powerbutton, com.moxuan1121.powerbuttonhooks, com.lclrc.squidgesture
 Filename: debs/com.moxuan1121.powerbuttonflashlight_1.0.0_iphoneos-arm64e.deb
 Size: 3038
@@ -629,7 +629,7 @@ Version: 0.1.2-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan1121
 Installed-Size: 76
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.moxuan1121.rightstatusshot_0.1.2-roothide_iphoneos-arm64e.deb
 Size: 5728
 MD5sum: 9a532daab18f080d3ba475851dfaf81a
@@ -644,7 +644,7 @@ Package: com.nan.bindfs
 Version: 0.7.4
 Architecture: iphoneos-arm64e
 Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
-Depends: firmware (>> 14.0), preferenceloader, firmware (>= 15.0)
+Depends: firmware (>= 15.0), preferenceloader
 Conflicts: mobilesubstrate (= 999)
 Filename: debs/com.nan.bindfs_0.7.4_iphoneos-arm64e.deb
 Size: 51068
@@ -663,7 +663,7 @@ Version: 1.0.1-7
 Architecture: iphoneos-arm64e
 Maintainer: T4MAG0
 Installed-Size: 804
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs/com.t4mag0.safarimodernizer_1.0.1-7_iphoneos-arm64e.deb
 Size: 195042
 MD5sum: 8ece78ed3854571863ce284f790e3825
@@ -685,10 +685,10 @@ MD5sum: d41d8cd98f00b204e9800998ecf8427e
 SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
 SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 Section: 源使用说明
-Description: 本源仅供个人使用，所有软件包只针对 iOS 15 与 Dopamine RootHide 环境适配，不支持其他系统版本或越狱环境，请勿尝试安装本说明包。
+Description: 本源仅供个人使用，所有软件包适用于 iOS 15 及以上的 Dopamine RootHide 环境，不支持其他越狱环境，请勿尝试安装本说明包。
 Tag: cydia::commercial
 Author: 墨轩
 Icon: https://moxuan1121.github.io/moxuan-repo/CydiaIcon.png
-Name: !!!【必看】本源为个人自用源，仅适配 iOS 15
+Name: !!!【必看】本源为个人自用源，适配 iOS 15 及以上
 Depends: firmware (>= 15.0)
 
