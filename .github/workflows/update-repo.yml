@@ -32,11 +32,11 @@ jobs:
           SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
           SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
           Section: 源使用说明
-          Description: 本源仅供个人使用，所有软件包只针对 iOS 15 与 Dopamine RootHide 环境适配，不支持其他系统版本或越狱环境，请勿尝试安装本说明包。
+          Description: 本源仅供个人使用，所有软件包适用于 iOS 15 及以上的 Dopamine RootHide 环境，不支持其他越狱环境，请勿尝试安装本说明包。
           Tag: cydia::commercial
           Author: 墨轩
           Icon: https://moxuan1121.github.io/moxuan-repo/CydiaIcon.png
-          Name: !!!【必看】本源为个人自用源，仅适配 iOS 15
+          Name: !!!【必看】本源为个人自用源，适配 iOS 15 及以上
           EOF
           awk -v RS='' -v ORS='\n\n' '
             {
@@ -47,13 +47,18 @@ jobs:
               choicy = $0 ~ /(^|\n)Package: com\.moxuan1121\.choicy(\n|$)/
               parallelx = $0 ~ /(^|\n)Package: com\.moxuan\.parallelx(\n|$)/
               apppriority_lite = $0 ~ /(^|\n)Package: com\.moxuan\.apppriority\.lite(\n|$)/
-              if ($0 !~ /(^|\n)Depends:/) {
-                if (!regionshot && !processguardian) $0 = $0 "\nDepends: firmware (>= 15.0)"
-              } else {
-                if (!regionshot && !processguardian && $0 !~ /firmware \(>= 15\.0\)/) sub(/(^|\n)Depends:[^\n]*/, "&, firmware (>= 15.0)")
-                if (regionshot) {
-                  gsub(/, firmware \(>= 15\.0\)|firmware \(>= 15\.0\), /, "")
-                }
+              # every package: iOS 15 and later, no upper limit
+              if ($0 !~ /(^|\n)Depends:/) $0 = $0 "\nDepends: firmware (>= 15.0)"
+              else {
+                match($0, /(^|\n)Depends:[^\n]*/)
+                line = substr($0, RSTART, RLENGTH)
+                pre = (substr(line, 1, 1) == "\n") ? "\n" : ""
+                body = line
+                sub(/^\n?Depends:[ ]*/, "", body)
+                n = split(body, parts, /, */)
+                rest = ""
+                for (i = 1; i <= n; i++) if (parts[i] != "" && parts[i] !~ /^firmware( |\(|$)/) rest = rest ", " parts[i]
+                $0 = substr($0, 1, RSTART - 1) pre "Depends: firmware (>= 15.0)" rest substr($0, RSTART + RLENGTH)
               }
               if (regionshot) {
                 $0 = $0 "\nIcon: https://moxuan1121.github.io/moxuan-repo/depictions/regionshot/icon.png"
@@ -74,7 +79,6 @@ jobs:
               if (apppriority_lite) {
                 $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/apppriority-lite/depiction.json"
               }
-              gsub(/, firmware \(<< 16\.0\)|firmware \(<< 16\.0\), /, "")
               print
             }
           ' Packages > Packages.new
@@ -82,13 +86,7 @@ jobs:
           awk -v RS='' '
             {
               count = gsub(/(^|\n)Depends:/, "&")
-              fontchange = $0 ~ /(^|\n)Package: com\.moxuan\.fontchange(\n|$)/
-              regionshot = $0 ~ /(^|\n)Package: com\.moxuan\.regionshot(\n|$)/
-              processguardian = $0 ~ /(^|\n)Package: com\.moxuan\.processguardian(\n|$)/
-              if (count != 1 || (!regionshot && $0 !~ /firmware \(>= 15\.0\)/)) exit 1
-              if ($0 ~ /firmware \(<< 16\.0\)/) exit 1
-              if (regionshot && $0 ~ /firmware \(>= 15\.0\)/) exit 1
-              if (processguardian && $0 !~ /firmware \(<< 17\.4\)/) exit 1
+              if (count != 1 || $0 !~ /Depends: firmware \(>= 15\.0\)/ || $0 ~ /firmware \(<</) exit 1
             }
           ' Packages
           gzip -9fk Packages
@@ -103,7 +101,7 @@ jobs:
             -o APT::FTPArchive::Release::Codename="ios" \
             -o APT::FTPArchive::Release::Architectures="iphoneos-arm iphoneos-arm64 iphoneos-arm64e" \
             -o APT::FTPArchive::Release::Components="main" \
-            -o APT::FTPArchive::Release::Description="墨轩插件源 · 仅适配 iOS 15 RootHide" \
+            -o APT::FTPArchive::Release::Description="墨轩插件源 · 适配 iOS 15 及以上 RootHide" \
             release . > Release.new
           mv Release.new Release
       - run: |
