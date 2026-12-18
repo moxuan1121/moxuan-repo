@@ -100,7 +100,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.1.0~alpha501"
+          "text": "0.1.0~alpha504"
         },
         {
           "class": "DepictionTableTextView",
@@ -132,6 +132,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.1.0~alpha504",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 长按截屏（仅复制）改为在后台生成图片再放进剪贴板，触发那一下的 CPU 占用明显降低。\n- 用分屏或小窗打开还没运行的应用时，直接显示应用的启动页，不再先把它画成整屏图片，打开那一下更省 CPU 和内存。\n- 面板完全展开后才能选中按钮：展开动画中途松手不再误触发；手指已经停在按钮上的，展开完成时自动选中。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.1.0~alpha501",
