@@ -46,6 +46,7 @@ jobs:
               jpcallerid = $0 ~ /(^|\n)Package: com\.moxuan1121\.jpcallerid(\n|$)/
               choicy = $0 ~ /(^|\n)Package: com\.moxuan1121\.choicy(\n|$)/
               parallelx = $0 ~ /(^|\n)Package: com\.moxuan\.parallelx(\n|$)/
+              apppriority_lite = $0 ~ /(^|\n)Package: com\.moxuan\.apppriority\.lite(\n|$)/
               if ($0 !~ /(^|\n)Depends:/) {
                 if (!regionshot && !processguardian) $0 = $0 "\nDepends: firmware (>= 15.0)" (fontchange ? "" : ", firmware (<< 16.0)")
               } else {
@@ -72,6 +73,9 @@ jobs:
               if (parallelx) {
                 $0 = $0 "\nIcon: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/icon.png"
                 $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json"
+              }
+              if (apppriority_lite) {
+                $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/apppriority-lite/depiction.json"
               }
               print
             }

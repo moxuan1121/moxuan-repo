@@ -1,0 +1,98 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### AppPriority Lite\n\n让常用应用在后台活得更久，同时尽量少耗电。\n\n适用于 iOS 15、Dopamine RootHide（arm64e）。不注入任何应用本身，只在系统的后台管理服务和桌面里工作。\n\n**安装或更新后需要重启用户空间才会生效。**",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 后台冻结\n\n应用退到后台 N 秒后就让系统挂起，可选 1、3、5、10、15、30 秒。挂起后不再占用 CPU，比系统默认的 30 秒更省电。因为时限缩短而超时的应用会被拦下，保持挂起，不会被结束。\n\n只压短应用自己申请的后台任务时限；音乐、导航、通话这类后台功能不受影响。但冻结会打断后台上传和下载，这类应用请把冻结关掉。\n\n#### 冷冻后保后台\n\n列表里的应用挂起后，会排在其他后台应用之后才被系统回收。系统还能冷冻时，会先留出最多 10 分钟让系统把它压缩写入闪存，腾出内存，然后再保住。\n\n#### 允许冷冻后台档应用\n\n让更多挂起的应用能被系统冷冻（压缩并写入闪存），对所有应用生效。\n\n#### 进程优先级（Nice）\n\n一般不用设置。数字越大越让出 CPU；负数会抢 CPU，可能让前台变卡。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "省电设计"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "后台守护程序平时处于休眠状态，只在列表里的应用启动、退出或挂起时才工作，手机睡眠时不会被它唤醒。\n\n日志只记录重要事件：守护程序启动、应用退出原因、超时拦截、系统冷冻不可用或恢复，以及各种失败。手动点「冷冻诊断」可以查看系统冷冻的详细状态。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 打开 **设置 → AppPriority Lite**，打开总开关。\n2. 点「添加应用」，选择想保在后台的应用。\n3. 不确定怎么设时，用右上角菜单里的「套用推荐配置」：退到后台 15 秒后冻结，适合大多数应用。\n4. 应用后面显示「档位 9」表示已经保住；显示「档位 3」表示正在等系统冷冻，最多约 10 分钟后会变成 9。\n\n设置页只在打开时刷新，想看最新状态请退出后重新进入。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 与完整版 AppPriority（com.moxuan.apppriority）不能同时安装。安装 Lite 会自动替换完整版，已有的应用列表和设置保留。想换回完整版，先卸载 Lite，再安装完整版。\n- 和完整版相比，去掉了手动内存优先级、前台/非前台任务角色和增强冷冻。\n- 保后台只是让应用更晚被回收，不能保证永远不被结束：内存极度紧张、应用自己崩溃或注销时仍会退出。\n- 不建议同时使用「一键清内存」类插件，它们靠逼系统结束后台应用来腾内存，和本插件的目标相反。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.1\n\n- 首个公开版本。\n- 守护程序改为由系统事件驱动，平时休眠，更省电。\n- 去掉手动内存优先级、任务角色和增强冷冻；日志只记重要事件。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
