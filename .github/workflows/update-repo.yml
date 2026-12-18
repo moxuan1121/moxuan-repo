@@ -74,7 +74,11 @@ jobs:
               }
               if (parallelx) {
                 $0 = $0 "\nIcon: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/icon.png"
-                $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json"
+                # The version in the address makes Sileo fetch a new changelog instead of its cached page.
+                match($0, /(^|\n)Version:[^\n]*/)
+                ver = substr($0, RSTART, RLENGTH)
+                sub(/^\n?Version:[ ]*/, "", ver)
+                $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json?v=" ver
               }
               if (apppriority_lite) {
                 $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/apppriority-lite/depiction.json"
