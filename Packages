@@ -152,6 +152,7 @@ Section: Tweaks
 Description: AppPriority 精简版：后台 N 秒冻结、允许冷冻后台档应用、冷冻后保后台、进程优先级(Nice)，只记重要日志（安装后需重启用户空间）
 Author: moxuan1121
 Name: AppPriority Lite
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/apppriority-lite/depiction.json
 
 Package: com.moxuan.battery27
 Version: 0.2.3
