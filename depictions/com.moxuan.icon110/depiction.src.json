@@ -1,0 +1,98 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Icon 110%\n\n桌面图标放大到 110%，配上原生质感的图标阴影，隐藏图标名称和页面圆点，桌面更简洁。\n\n无设置，安装即生效。只注入桌面进程（SpringBoard）。本源同时提供两个版本，在包页面「选择版本」可以切换。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "两个版本共有"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 应用和文件夹图标固定放大到 110%，打开、关闭应用和文件夹时的过渡动画保持顺滑。\n- 长按菜单收回时，临时图标也保持 110%。\n- 支持的应用图标下方显示原生 PNG 阴影（文件夹图标没有外阴影）。\n- 隐藏应用和文件夹名称，包括「最近更新」小圆点。\n- 隐藏主屏幕和文件夹的页面圆点。\n- 小组件保持系统大小。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.4.24~beta2+iconglass… 玻璃版"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Dock、打开的文件夹、桌面文件夹缩略图的背景换成玻璃效果：不模糊，只有斜向高光、细边框和渐变边缘，只有 Dock 外侧带柔和阴影。\n- 玻璃边缘贴合系统背景的圆角形状。\n- 通知角标换成粉色、略透明的玻璃胶囊，数字直接显示在上面。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.4.23~beta8"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Dock 和文件夹背景改为透明。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 本插件已整合 IconShadow，会替换 com.wkk.iconshadow，不要再单独安装 IconShadow。\n- 两个版本是同一个包，同时只能装一个；装了旧版的，Sileo 会把玻璃版当作更新提示。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.4.24~beta2+iconglass30badge5perf2\n\n- 玻璃版：Dock、文件夹背景和通知角标改为玻璃效果；玻璃只绘制一次重复使用，桌面动画更省。\n\n#### 1.4.23~beta8\n\n- 透明 Dock 和文件夹背景。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

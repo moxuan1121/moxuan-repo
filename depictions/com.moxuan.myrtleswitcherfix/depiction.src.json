@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Myrtle Minimal Unified\n\n基于 m4fn3 的 Myrtle 1.4.1.1，修复了在 iOS 15 RootHide 上的稳定性问题，并支持直接吸附到右上角。去掉了诊断日志和 MyrtleSupport。\n\n用侧边手柄呼出环形选择器，把应用以悬浮窗口打开。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **单窗口模式**：在一个悬浮窗口里打开应用，切换应用时替换窗口内容；上下滑动手柄可把窗口吸附到右上/左上角，长按手柄可固定窗口。多窗口模式需要另装 uz.ra 的 Aerial。\n- **环形选择器**：放常用应用和操作，例如 Wi‑Fi、蜂窝数据、手电筒、截屏、录屏、旋转锁定、深色模式、运行快捷指令、打开 URL、结束后台应用等。\n- **中心按钮**：基础模式、快捷模式、快捷模式（反向）三种行为可选。\n- **系统集成**：可以从通知或通用链接直接在窗口中打开应用。\n- **16:9 与键盘**：指定应用始终 16:9，吸附或横屏时自动 16:9；键盘可显示在窗口外。\n- 手柄外观、自动隐藏、双侧手势、右手模式、窗口圆角、记忆位置和大小等都可调。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "打开 **设置 → Myrtle**，在「主要设置」里选择多任务样式、中心按钮样式和菜单项目，其余细节在各个子页面调整。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 与原版 Myrtle（com.m4fn3.myrtle）冲突，不能同时安装。\n- 部分设置需要重启 SpringBoard 才生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.3.10+m1.4.1.1\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

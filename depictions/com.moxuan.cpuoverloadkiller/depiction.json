@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### CPUOverloadKiller\n\nCPU 过载守护：给指定的应用或守护程序设定 CPU 上限，连续超限到设定时间就自动结束该进程，防止个别进程长时间占满 CPU、发热耗电。\n\n只在桌面进程（SpringBoard）里工作。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 只监控你添加的目标\n\n可以添加应用程序或守护程序。点按目标调整参数；左滑删除会立即关闭监控，但保留原来的参数。\n\n#### 触发条件\n\n- **CPU 上限**：2%～1000%，100% 约等于一个核心满载，可覆盖多核负载。\n- **连续超限（秒）**：只有连续超过上限达到这个时间才会结束进程，中途降下来会重新计时。\n- **后台继续监控**：应用默认只在前台时采样，打开后进入后台也继续监控；守护程序运行时始终监控。\n\n#### 采样策略\n\n低负载、接近阈值、超限三档分别设置采样间隔。低于「CPU 上限 × 接近阈值比例」时用低负载间隔，达到这个比例后加快采样，超过上限后用超限间隔并开始累计时间。例如上限 50%、比例 50%，CPU 到 25% 起进入接近阈值采样。\n\n#### 省电\n\n没有可采样的目标时会停掉定时器，不在后台空转。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 打开 **设置 → CPUOverloadKiller**，打开「启用全局保护」。\n2. 点「添加目标」，选择应用程序或守护程序。\n3. 点按已添加的目标，按需调整 CPU 上限和连续超限时间。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 结束进程前会再次确认进程身份，避免误杀。\n- 关键系统进程和越狱核心进程不能添加。\n- 「运行状态」页面不会自动刷新，需要时点「刷新当前状态」。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.12"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.12\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

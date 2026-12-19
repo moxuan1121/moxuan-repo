@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 巨魔 GitHub 下载\n\n给 TrollStore（含魔改版）加上 GitHub 登录，可以直接下载安装私有仓库、草稿 Release 和 Actions 构建产物里的 .ipa / .tipa。\n\n只注入 TrollStore。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 应用列表左上角多一个 GitHub 按钮：从链接安装、登录、退出登录。\n- 支持的链接：Release 页面和下载链接（含草稿和私有仓库）、仓库主页（取最新 Release）、Actions 运行和构建产物链接、仓库里的 ipa 文件链接。\n- TrollStore 自带的「从链接安装」遇到 GitHub 链接也会走登录下载。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "登录方式"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "在插件打开的网页里登录 GitHub，生成 Token 后插件会自动读取完成登录（只需要 repo 权限）；也可以手动粘贴 Token。Token 保存在钥匙串里。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 按 TrollStore 2.1.1 魔改版的界面适配，其他版本可能不显示 GitHub 按钮。\n- 退出登录不会删除 GitHub 网站上的 Token，需要时到 GitHub 的 Settings → Developer settings 里手动删除。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.0\n\n- 首个版本。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

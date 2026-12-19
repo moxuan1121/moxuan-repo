@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "debs/*.deb"
+      - "depictions/*/depiction.src.json"
       - ".github/workflows/update-repo.yml"
   workflow_dispatch:
 
@@ -38,7 +39,10 @@ jobs:
           Icon: https://moxuan1121.github.io/moxuan-repo/CydiaIcon.png
           Name: !!!【必看】本源为个人自用源，适配 iOS 15 及以上
           EOF
-          awk -v RS='' -v ORS='\n\n' '
+          # packages with depictions/<package id>/depiction.src.json get a generated depiction page
+          dep_pkgs="$(cd depictions && for d in */; do [ -f "$d/depiction.src.json" ] && printf '%s ' "${d%/}"; done)"
+          awk -v RS='' -v ORS='\n\n' -v dep_pkgs="$dep_pkgs" '
+            BEGIN { n = split(dep_pkgs, list, " "); for (i = 1; i <= n; i++) has_dep[list[i]] = 1 }
             {
               fontchange = $0 ~ /(^|\n)Package: com\.moxuan\.fontchange(\n|$)/
               regionshot = $0 ~ /(^|\n)Package: com\.moxuan\.regionshot(\n|$)/
@@ -80,6 +84,15 @@ jobs:
                 sub(/^\n?Version:[ ]*/, "", ver)
                 $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json?v=" ver
               }
+              match($0, /(^|\n)Package:[^\n]*/)
+              pkg = substr($0, RSTART, RLENGTH)
+              sub(/^\n?Package:[ ]*/, "", pkg)
+              if (pkg in has_dep) {
+                match($0, /(^|\n)Version:[^\n]*/)
+                ver = substr($0, RSTART, RLENGTH)
+                sub(/^\n?Version:[ ]*/, "", ver)
+                $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/" pkg "/depiction.json?v=" ver
+              }
               if (apppriority_lite) {
                 $0 = $0 "\nSileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/apppriority-lite/depiction.json"
               }
@@ -93,6 +106,24 @@ jobs:
               if (count != 1 || $0 !~ /Depends: firmware \(>= 15\.0\)/ || $0 ~ /firmware \(<</) exit 1
             }
           ' Packages
+          # depiction.src.json -> depiction.json with __VERSION__ = the package's version(s) in Packages
+          python3 - <<'PY'
+          import glob, json, os, re
+          versions = {}
+          for block in open("Packages", encoding="utf-8").read().split("\n\n"):
+              p = re.search(r"^Package: (.+)$", block, re.M)
+              v = re.search(r"^Version: (.+)$", block, re.M)
+              if p and v:
+                  versions.setdefault(p.group(1).strip(), []).append(v.group(1).strip())
+          for src in glob.glob("depictions/*/depiction.src.json"):
+              pkg = os.path.basename(os.path.dirname(src))
+              text = open(src, encoding="utf-8").read()
+              ver = " / ".join(versions.get(pkg, [])) or "-"
+              text = text.replace("__VERSION__", json.dumps(ver, ensure_ascii=False)[1:-1])
+              json.loads(text)
+              with open(os.path.join(os.path.dirname(src), "depiction.json"), "w", encoding="utf-8") as f:
+                  f.write(text)
+          PY
           gzip -9fk Packages
           bzip2 -9fk Packages
           rm -f Release
@@ -111,6 +142,6 @@ jobs:
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add Packages Packages.gz Packages.bz2 Release
+          git add Packages Packages.gz Packages.bz2 Release depictions
           git diff --cached --quiet || git commit -m "Update package index"
           git push

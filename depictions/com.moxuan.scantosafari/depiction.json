@@ -1,0 +1,62 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 扫码直开 Safari\n\n系统「扫码器」扫到网址后直接在 Safari 打开，不再弹出 App 内的 Safari 小窗。\n\n无设置，安装即生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "说明"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 只对控制中心里的「扫码器」（com.apple.BarcodeScanner）生效，相机 App 扫码不受影响。\n- 安装后如果没有效果，在多任务里把扫码器划掉再打开一次。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.2\n\n- 正式版，去掉调试日志。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

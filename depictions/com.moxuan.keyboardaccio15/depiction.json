@@ -1,0 +1,74 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Keyboard Accio 15 Minimal\n\niOS 15 上单击地球键只在前两个已启用的键盘之间切换，长按地球键仍可以选择全部键盘。\n\n基于 Hiraku 的 Keyboard Accio 精简而来。无设置，安装即生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "到 **设置 → 通用 → 键盘 → 键盘**，点右上角「编辑」拖动排序，排在最前面的两个键盘就是单击地球键来回切换的两个。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 注入所有加载 UIKit 的进程，以便在任何 App 的键盘里生效。\n- 长按地球键弹出的键盘列表不受影响。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.0\n\n- 首个版本。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

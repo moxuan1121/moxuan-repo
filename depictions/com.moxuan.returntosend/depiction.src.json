@@ -1,0 +1,62 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 回车发送\n\n在「信息」App（iMessage / 短信）的输入框里按键盘回车键直接发送，不再换行；键盘回车键显示为「发送」。\n\n无设置，安装即生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "说明"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 拼音组字时按回车照常把拼音上屏，不会误发送。\n- 粘贴多行文字不受影响。\n- 通知里的快速回复同样生效。\n- 只注入「信息」App 和它的通知扩展。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.1\n\n- 回车发送前先确认发送按钮可用，否则按系统原样处理。\n\n#### 0.1.0\n\n- 首个版本。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

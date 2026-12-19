@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### ShortcutPanel\n\n屏幕侧边的小手柄：按住向屏幕内拖动，呼出快捷面板，一下执行常用动作、快捷指令或打开应用。\n\n只在桌面进程（SpringBoard）里工作，不注入其他应用。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 侧边手柄\n\n可放在屏幕左侧或右侧。按住手柄向屏幕内拖动呼出面板，往回拖取消。手柄高度、垂直位置、白条位置、阴影宽度和位置都可以调。\n\n#### 可以添加的动作\n\n- **系统与越狱动作**：控制中心、通知中心、截图、截图仅复制、锁屏、重启 SpringBoard、关闭后台应用、清理全部应用后台、关闭后台并重启 SB、重启用户空间、重启手机、关机、刷新应用图标。\n- **快捷指令**：直接在后台运行“快捷指令”App 里的指令。\n- **应用快捷方式**：应用图标长按菜单里的动作。\n- **打开应用**。\n- **URL 链接**：网页地址或已安装应用的 URL Scheme。\n\n#### 面板\n\n只添加一个动作时，拖出手柄直接执行；两个或以上时显示面板。动作可以拖动排序、左滑移除，也能改名、换成 SF Symbol 或自己的图片。面板图标尺寸（20～64）和面板最小宽度可调。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 打开 **设置 → ShortcutPanel**，打开「启用插件」。\n2. 在「手柄位置」选择左侧或右侧，按需调整手柄外观。\n3. 点「添加动作」选择要放进面板的项目。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 应用快捷方式需要先在桌面长按一次该应用图标，让系统生成动态菜单后才能读取到。\n- 与 BottomControlX 冲突，不能同时安装。\n- 「维护」里可以重置全部设置或重启 SpringBoard。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.2"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.2\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

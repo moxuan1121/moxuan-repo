@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### FontChange\n\n更换系统字体和锁屏字体的 App：导入字体后一键应用，自动刷新语言缓存并重启用户空间；也能一键恢复系统字体。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 更换系统字体和锁屏字体。\n- 可以从「文件」或其他 App 用分享菜单把字体发给 FontChange 导入。\n- 一键恢复系统原字体。\n- 更换后自动刷新语言缓存、重启用户空间，不用手动操作。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "更换过程"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为了让系统重新加载字体缓存，App 会临时切换到另一种语言，然后自动切回原来的语言并重启用户空间。过程中短暂看到其他语言的界面属于正常现象，等它自动重启完成即可。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 字体数据保存在越狱目录 /var/mobile/Library/Application Support/FontChange。\n- 更换或恢复字体都会重启用户空间，请先保存好正在进行的内容。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.2.11\n\n- 修复更换字体后停在临时语言、不自动重启的问题。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

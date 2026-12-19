@@ -1,0 +1,62 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### WCPulseLite\n\n微信小功能合集：置顶点击保留、首页圆角、视频两侧长按倍速、防撤回、引用跳转、消息直达、群聊艾特提示等，每项都能单独开关。\n\n只注入微信。开关在微信 **我 → 设置 → WCPulseLite**。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **置顶**：置顶点击保留。\n- **首页圆角**：首页列表改为圆角卡片，可调上下间距、浅色和深色背景颜色（重启微信生效）。\n- **视频倍速**：长按视频左侧或右侧临时倍速播放，左右两侧的倍速分别设置。\n- **消息**：防撤回，并显示撤回提示（时间格式可改）；左滑消息快速引用或撤回。\n- **引用**：点击引用直接跳到原消息，图片、视频引用也可以跳转。\n- **群聊艾特**：提示有人 @ 你，可选跳到最新或最早的一条 @，已看到的不再提示。\n- **输入框**：输入框为空时长按直接录语音。\n- **消息直达**：前台、后台分别开关，并可选择直达模式。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.1.12"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.12\n\n- 整理代码，功能不变。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

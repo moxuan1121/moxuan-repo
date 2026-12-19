@@ -1,0 +1,74 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Alook 文件管理一键退出\n\n在 Alook 浏览器的文件管理里，底部工具栏多一个 ✕，点一下直接关闭文件管理回到网页，不用一层层返回。\n\n无设置，安装即生效。只注入 Alook 浏览器。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "✕ 出现的位置"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 文件管理首页：底部「+」的左边。\n- 各个文件夹页面：底部「+」的左边。\n- 打开文件后的页面：底部工具栏最右侧按钮的左边。\n\n没有底部工具栏的页面不会加 ✕。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 只对 Alook 浏览器（com.ld.TakeBrowser）生效。\n- 文件管理处于「选择」模式时，✕ 可能暂时消失，退出选择模式后恢复。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.4"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.0.4\n\n- 打开文件后的页面也加上 ✕，位于工具栏最右侧按钮左边。\n\n#### 1.0.3\n\n- 文件管理首页也加上 ✕。\n\n#### 1.0.2\n\n- ✕ 改放在底部工具栏「+」的左边，点一下关闭整个文件管理。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

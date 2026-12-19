@@ -1,0 +1,98 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 智能温控\n\n独立温控插件：指定的应用在前台时切到模拟低电频率；电池温度达到阈值时防止温控降频；其余时间交还苹果原生温控。也可以手动固定一种模式。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "CPU 模式"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **自动**：列表中的应用在前台 → 模拟低电频率；否则电池温度 ≥ 阈值 → 防止温控降频；低于阈值 → 苹果原生温控。\n- **苹果原生温控**、**模拟低电频率**、**防止温控降频**：固定为该模式，不随场景切换。\n\n设置页会显示当前生效的模式，并能测量大核实际频率（约 1 秒），确认降频是否真的生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "屏幕与高级"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **防止温控暗屏**：切换时会自动重启 thermalmonitord。\n- **禁温度计弹窗**、**禁用口袋高温**、**锁定阳光暴晒**。\n- **调试日志**：记录模式切换过程到 /var/mobile/InsulationAuto.log 和 InsulationAuto-sb.log（各最多 300 行），关闭时不记录并删除已有日志。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 打开 **设置 → 智能温控**，打开「启用」。\n2. CPU 模式选「自动」，设置温度阈值。\n3. 在「模拟低电频率的应用」里勾选需要降频省电的应用（可按名称、拼音或首字母搜索）。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 切换模式时会重启温控服务 thermalmonitord，频率才会真正改变。\n- 与 Insulation（com.be-huge.insulation）冲突，不能同时安装。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.4.8\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

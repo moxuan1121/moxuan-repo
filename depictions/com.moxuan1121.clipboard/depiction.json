@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### clipboard\n\niOS 15 剪贴板历史：自动保存复制过的文字和图片，随时呼出面板找回、粘贴。\n\n只在桌面进程（SpringBoard）里工作，不注入普通应用。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 保存文字和图片的复制历史，面板里可以搜索、按来源 App 筛选。\n- 点击条目复制，支持自动粘贴。\n- 卡片右滑收藏，可以给收藏加标题；收藏不会被自动删除。左滑删除单条记录。\n- 同样的文字再次复制时只把原记录提到最前，不重复保存。\n- 右上角可以钉住面板，粘贴后面板不收起。\n- 最多保存 50～1000 条（默认 500），超过时自动删除最旧的记录。\n- 可选关闭系统的「已粘贴」「已复制」提醒。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "呼出面板"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 用「快捷指令」的「打开 URL」打开 prefs://root=clipboard_history，可放到辅助触控、背面轻点等位置。\n- 也可以在 **设置 → clipboard** 里点「打开剪切板」。\n- 点面板外侧收起。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 面板高度可在设置里调整（180～900pt）。\n- 调低保存上限会立即删除多出的旧记录（收藏除外）。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.3.0\n\n- 从面板粘贴不再改变历史顺序；同样文字再次复制时提到最前，不重复保存。\n- 新增「最多保存」设置，50～1000 条可选。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 电池27\n\n仿 iOS 27 的状态栏电池：去掉描边的实心胶囊，电量百分比数字显示在电池图标里面。\n\n无设置，安装即生效。只注入桌面进程（SpringBoard）。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "效果"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 实心胶囊电池，没有外框描边。\n- 电量数字镂空显示在电池内部。\n- 充电时显示闪电，电池为绿色；低电量模式为黄色；电量 20% 及以下为红色。\n- 控制中心里只显示电池图标，不显示数字，下拉时平滑过渡。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 只修改状态栏里的电池图标，控制中心的「85%」这类文字不改。\n- 卸载后恢复系统原样。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.2.3"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.2.3\n\n- 恢复为 0.1.10 的实现，桌面和各个 App 里显示都正常。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

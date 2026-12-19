@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### ProcessGuardian\n\n按进程设置内存优先级、进程优先级（Nice）、内存上限和 CPU 上限，由后台守护程序写入并回读确认，被系统改回时会重新写入。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 进程配置\n\n可以添加应用或系统进程（按包名或进程名识别），每个进程可加备注作为显示名称。\n\n- **活跃 / 后台内存限制（MB）**：0 表示不设置，-1 恢复系统默认上限，其他数值为最大内存。\n- **内存优先级（Jetsam）**：-1 不设置，0 交还系统，其余为档位（10 空闲延迟 … 100 前台 … 210 最高）。iOS 15 会自动换算成内核数值。\n- **进程优先级（Nice）**：-20 最优先到 19 最低，默认 0。\n- **CPU 上限**：2%～1000%，连续超限达到设定秒数后结束进程；可选择后台也继续监控，采样间隔默认低负载 60 秒、接近阈值 15 秒、超限 1 秒。\n\n#### 状态与日志\n\n进程列表显示每项是否已生效（✅ 已生效、❌ 写入失败或未达目标、➖ 等待更新），可按进程优先级或内存优先级排序。运行日志可按标签筛选、清空，日志超过设定大小（默认 2MB）自动清空。\n\n#### 配置维护\n\n配置可以导入、导出（跨设备迁移），恢复默认配置，或用 Filza 直接打开原始配置文件。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. 打开 **设置 → ProcessGuardian**，打开「生效开关」。\n2. 点「添加进程」，选择应用或系统进程。\n3. 在编辑页填写需要的内存、优先级和 CPU 限制，不需要的项保持「不设置」。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 关闭「生效开关」会停止应用配置，并恢复已接管进程的优先级和内存限制。\n- 同一个进程不要同时交给本插件和 AppPriority、MemoryControlX 等同类插件管理，设置会互相覆盖。\n- 内存上限设得过低会让应用被系统结束。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.1.30~limits"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.30~limits\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

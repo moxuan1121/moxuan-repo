@@ -1,0 +1,110 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 抖音极速版精简\n\n给抖音极速版省电：关掉后台监控、画质增强、多余的预加载等耗电项目，每一项都能单独开关。\n\n只注入抖音极速版（com.ss.iphone.ugc.aweme.lite）。开关在抖音 **设置 → 极速版精简**。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "省电"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **暂停帧率检测**：抖音自带的性能监控每秒回调 60 次，让屏幕一直保持 60Hz 刷新。\n- **隐藏弹幕**：隐藏视频上的弹幕层，并停掉弹幕时钟。\n- **避开 H.266**：部分视频用 H.266 编码，只能 CPU 软解。同一视频有 H.264/H.265 版本时不选 H.266。有视频放不出来就关掉。\n- **暂停磁盘统计**：抖音会不定期遍历整个缓存目录统计占用，期间占满一个核几十秒。不影响缓存清理。\n- **正则缓存**：规则引擎每次匹配都重新编译正则（直播间尤其频繁），打开后复用编译结果，匹配结果不变。\n- **后台暂停**：退到后台或锁屏时暂停正在播放的视频（否则音频解码约占 6% CPU）。用后台听声音就关掉。\n- **直播采样**：暂停直播间里不停采样 CPU、内存、帧率的性能评级。\n- **小程序预加载**：不在启动后预先加载小程序运行环境。\n- **关画质增强**：关掉超分辨率、锐化和横屏视频的实时模糊背景，画面稍软，GPU 负担小很多。\n- **限制预加载**：最多只预加载后面 2 条视频，蜂窝网络下省电明显。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "用功能换省电（默认关）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **最高 720p**：短边超过 720 像素的清晰度不选。\n- **去直播卡片**：推荐流里不再出现直播。\n- **关礼物特效**：直播间的大礼物、人脸特效和进场特效都不播放，礼物条和评论照常显示。\n- **关金币**：隐藏看视频赚金币的挂件并停掉计时，打开后不再得金币。\n- **限 30 帧**：界面动画和滑动最高 30 帧（杀掉重开后完全生效）。\n- **直播 720p**：进直播间时把原画/蓝光改成超清，手动切换不受影响。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "少加载没用的东西（默认关）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "直播间动态表情、直播徽章和礼物图标、直播互动组件、进场荣誉配置图、同城组件、小程序图片都可以不下载；还能暂停离线资源包更新（新活动页可能打不开，出问题先关这个）。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "抖音自带监控与诊断"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **关闭卡顿监控**、**关闭调试和追踪杂项**、**拦截性能监控上报**（默认关，只拦截 mon / slardar 上报，不动推荐用的行为日志）。\n- **耗电诊断记录**：每分钟把 CPU、网络、解码等情况写入日志，可在设置页导出或清空。\n- **后台任务归因**：开发者测试用，默认关。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 打开开关立即生效；关掉开关需要杀掉抖音重开才完全恢复。\n- 遇到视频放不出来、页面打不开，先关「避开 H.266」和「暂停资源包更新」再试。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.7.5\n\n- 此前的更新记录没有整理到这里。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

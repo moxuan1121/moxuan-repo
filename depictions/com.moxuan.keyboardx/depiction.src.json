@@ -1,0 +1,86 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Keyboard Edit Toolbar（焊死配置版）\n\n在系统键盘底栏加一排编辑按钮，空格键可以直接拖动移动光标，九宫格键盘多出「清空」「重输」键。\n\n没有设置页，所有参数固定在插件里。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "工具条"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "键盘底栏地球键与麦克风键之间放四个按钮，只在竖屏显示。\n\n| 按钮 | 短按 | 长按 |\n|---|---|---|\n| 粘贴 | 粘贴剪贴板 | 全选并复制 |\n| 向左 | 光标左移一个字 | 光标移到开头 |\n| 向右 | 光标右移一个字 | 光标移到末尾 |\n| 收起键盘 | 收起键盘 | 清空输入框全部内容 |",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "系统按键"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **空格键按住拖动**：不用长按，键盘直接变成触控板，光标跟着手指移动。正在输入拼音时，空格键仍然是选第一个候选。\n- **九宫格「清空」键**（原来的 ^_^ 键）：清空输入框全部内容。\n- **九宫格「重输」键**（输入拼音时同位置的「分隔」键）：只清空正在输入的拼音和候选，已上屏的文字保留。\n- 按下「清空」「重输」后滑开 20pt 以上再松手可以取消。\n- 删除键保持系统原样。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 注入所有加载 UIKit 的进程，在任何 App 的系统键盘里都能用。\n- 同时安装 SwipeExtenderX 时，不要给空格键设置滑动动作。\n- 会替换旧包 cn.example.kbedittoolbar。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.15.2-fixed\n\n- 优化键盘上频繁执行的代码，打字更省电。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
