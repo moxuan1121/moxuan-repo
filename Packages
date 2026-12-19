@@ -101,6 +101,7 @@ Section: Tweaks
 Description: iOS 15 roothide 侧边手柄快捷面板 ShortcutPanel
 Author: mox1121
 Name: ShortcutPanel
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.mox1121.shortcutpanel/depiction.json?v=1.0.2
 
 Package: com.moxuan.alookquickexit
 Version: 1.0.4
@@ -117,6 +118,7 @@ Section: Tweaks
 Description: Alook 浏览器文件管理首页、各文件夹（「+」左边）及打开文件的页面（最右侧按钮左边），底部工具栏多一个 ✕，点一下直接关闭文件管理回到网页，不用一层层返回。无设置，安装即生效。
 Author: moxuan1121
 Name: Alook文件管理一键退出
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.alookquickexit/depiction.json?v=1.0.4
 
 Package: com.moxuan.appdata
 Version: 2.0.48
@@ -169,6 +171,7 @@ Section: Tweaks
 Description: 仿 iOS 27 状态栏电池：无描边实心胶囊，电量百分比数字显示在电池图标内。无设置，安装即生效。
 Author: moxuan1121
 Name: 电池27
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.battery27/depiction.json?v=0.2.3
 
 Package: com.moxuan.cpuoverloadkiller
 Version: 1.0.12
@@ -185,6 +188,7 @@ Section: Tweaks
 Description: Global CPU overload watchdog for applications and daemons.
 Author: moxuan1121
 Name: CPUOverloadKiller
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.cpuoverloadkiller/depiction.json?v=1.0.12
 
 Package: com.moxuan.dyliteslim
 Version: 0.7.5
@@ -201,6 +205,7 @@ Section: Tweaks
 Description: 抖音极速版省电精简：暂停性能监控帧率检测、隐藏弹幕、避开 H.266 视频格式（免软解）、暂停磁盘占用统计、规则引擎正则缓存、退到后台暂停播放、暂停直播性能采样、关闭小程序预加载、关闭画质增强（超分/锐化/模糊背景）、限制预加载、可选最高 720p、可选拦截性能监控上报，附带耗电诊断日志。另有可选（默认关）：推荐流不出直播、关闭直播礼物特效、关闭金币任务、画面最高 30 帧。开关在抖音「设置」→「极速版精简」。
 Author: moxuan1121
 Name: 抖音极速版精简
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.dyliteslim/depiction.json?v=0.7.5
 
 Package: com.moxuan.fontchange
 Version: 1.2.11
@@ -217,6 +222,7 @@ Section: Utilities
 Description: Manages custom system and lock-screen fonts on supported iOS 15+ jailbreak environments, refreshes language caches, restores system fonts, and reboots userspace.
 Author: moxuan1121
 Name: FontChange
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.fontchange/depiction.json?v=1.2.11
 
 Package: com.moxuan.icon110
 Version: 1.4.23~beta8
@@ -235,6 +241,7 @@ Section: Tweaks
 Description: 110% icons with stable integrated icon shadows, smooth transitions, hidden labels and page dots, plus transparent Dock and folder backgrounds.
 Author: moxuan1121
 Name: Icon 110%
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.icon110/depiction.json?v=1.4.23~beta8
 
 Package: com.moxuan.icon110
 Version: 1.4.24~beta2+iconglass30badge5perf2
@@ -253,6 +260,7 @@ Section: Tweaks
 Description: 110% icons with stable integrated icon shadows, smooth transitions, hidden labels and page dots, plus glass Dock and folder backgrounds.
 Author: moxuan1121
 Name: Icon 110%
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.icon110/depiction.json?v=1.4.24~beta2+iconglass30badge5perf2
 
 Package: com.moxuan.insulationauto
 Version: 1.4.8
@@ -270,6 +278,7 @@ Section: Tweaks
 Description: 独立温控插件：前台应用切到模拟低电频率；电池温度达阈值切到防止温控降频；其余恢复原生温控。也可手动固定模式。
 Author: moxuan1121
 Name: 智能温控
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.insulationauto/depiction.json?v=1.4.8
 
 Package: com.moxuan.kayoko
 Version: 4.7.38
@@ -343,6 +352,7 @@ Section: Tweaks
 Description: On iOS 15, a globe-key tap switches only between the first two enabled keyboards. Long press remains available for all keyboards.
 Author: Hiraku, moxuan1121
 Name: Keyboard Accio 15 Minimal
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.keyboardaccio15/depiction.json?v=1.0.0
 
 Package: com.moxuan.keyboardx
 Version: 0.15.2-fixed
@@ -361,6 +371,7 @@ Section: Tweaks
 Description: Fixed RootHide build using the exact user-supplied KBET profile; no settings bundle or runtime preference access.
 Author: you
 Name: Keyboard Edit Toolbar (焊死配置版)
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.keyboardx/depiction.json?v=0.15.2-fixed
 
 Package: com.moxuan.myrtleswitcherfix
 Version: 0.5.3.10+m1.4.1.1
@@ -379,6 +390,7 @@ Section: Tweaks
 Description: Myrtle 1.4.1.1 and iOS 15 RootHide stable fixes, including direct upper-right snap; no diagnostic logging or MyrtleSupport.
 Author: moxuan
 Name: Myrtle Minimal Unified
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.myrtleswitcherfix/depiction.json?v=0.5.3.10+m1.4.1.1
 
 Package: com.moxuan.parallelx
 Version: 0.1.0~alpha504
@@ -414,6 +426,7 @@ Section: Tweaks
 Description: iOS process priority, memory limits and adaptive CPU monitoring
 Author: moxuan1121
 Name: ProcessGuardian
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.processguardian/depiction.json?v=0.1.30~limits
 
 Package: com.moxuan.quietnotify
 Version: 1.0.0
@@ -430,6 +443,7 @@ Section: Tweaks
 Description: 熄屏时来通知不点亮屏幕。
 Author: moxuan1121
 Name: 静默通知
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.quietnotify/depiction.json?v=1.0.0
 
 Package: com.moxuan.regionshot
 Version: 0.9.18-roothide
@@ -464,6 +478,7 @@ Section: Tweaks
 Description: 信息（iMessage/短信）输入框里按键盘回车键直接发送，不再换行；键盘回车键显示为“发送”。拼音组字时回车照常上屏，粘贴多行文字不受影响。通知里快速回复同样生效。无设置，安装即生效。
 Author: moxuan1121
 Name: 回车发送
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.returntosend/depiction.json?v=0.1.1
 
 Package: com.moxuan.scantosafari
 Version: 1.0.2
@@ -480,6 +495,7 @@ Section: Tweaks
 Description: 系统“扫码器”扫到网址后直接在 Safari 打开，不再弹出 App 内的 Safari 小窗。
 Author: moxuan1121
 Name: 扫码直开Safari
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.scantosafari/depiction.json?v=1.0.2
 
 Package: com.moxuan.sileo
 Version: 2.5.1-15.29
@@ -516,6 +532,7 @@ Section: Tweaks
 Description: 给 TrollStore（含魔改版）加上 GitHub 登录，可直接下载安装私有仓库、草稿 Release 和 Actions 构建产物里的 .ipa / .tipa。应用列表左上角多一个 GitHub 按钮；TrollStore 自带的“从链接安装”遇到 GitHub 链接也会走登录下载。
 Author: moxuan1121
 Name: 巨魔 GitHub 下载
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.trollstoregithub/depiction.json?v=0.1.0
 
 Package: com.moxuan.wcpulselite
 Version: 0.1.12
@@ -532,6 +549,7 @@ Section: Tweaks
 Description: 置顶点击保留 / 首页圆角 / 视频两侧长按倍速 / 消息直达 / 群聊艾特提示
 Author: moxuan
 Name: WCPulseLite
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.wcpulselite/depiction.json?v=0.1.12
 
 Package: com.moxuan1121.choicy
 Version: 1.5.4-8
@@ -568,6 +586,7 @@ Section: Tweaks
 Description: iOS 15 剪贴板历史，保存文字和图片，支持自动粘贴。
 Author: moxuan1121
 Name: clipboard
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan1121.clipboard/depiction.json?v=0.3.0
 
 Package: com.moxuan1121.jpcallerid
 Version: 0.9.21
@@ -606,6 +625,7 @@ Section: Tweaks
 Description: RootHide-only side-button actions and optional low power mode while locked.
 Author: moxuan1121
 Name: PowerButton
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan1121.powerbutton/depiction.json?v=1.1.10
 
 Package: com.moxuan1121.powerbuttonflashlight
 Version: 1.0.0
@@ -623,6 +643,7 @@ Section: Tweaks
 Description: Triple-press the side button to toggle the flashlight. No settings.
 Author: moxuan1121
 Name: PowerButton Flashlight
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan1121.powerbuttonflashlight/depiction.json?v=1.0.0
 
 Package: com.moxuan1121.rightstatusshot
 Version: 0.1.2-roothide
@@ -639,6 +660,7 @@ Section: Tweaks
 Description: Swipe right within the right half of the status bar for a system screenshot. Experimental.
 Author: moxuan1121
 Name: RightStatusShot
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan1121.rightstatusshot/depiction.json?v=0.1.2-roothide
 
 Package: com.nan.bindfs
 Version: 0.7.4
