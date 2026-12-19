@@ -40,7 +40,7 @@ jobs:
           Name: !!!【必看】本源为个人自用源，适配 iOS 15 及以上
           EOF
           # packages with depictions/<package id>/depiction.src.json get a generated depiction page
-          dep_pkgs="$(cd depictions && for d in */; do [ -f "$d/depiction.src.json" ] && printf '%s ' "${d%/}"; done)"
+          dep_pkgs="$(cd depictions && for d in */; do if [ -f "$d/depiction.src.json" ]; then printf '%s ' "${d%/}"; fi; done)"
           awk -v RS='' -v ORS='\n\n' -v dep_pkgs="$dep_pkgs" '
             BEGIN { n = split(dep_pkgs, list, " "); for (i = 1; i <= n; i++) has_dep[list[i]] = 1 }
             {
