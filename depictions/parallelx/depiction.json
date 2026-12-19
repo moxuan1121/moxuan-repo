@@ -100,7 +100,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.1.0~alpha504"
+          "text": "0.1.0~alpha508"
         },
         {
           "class": "DepictionTableTextView",
@@ -132,6 +132,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.1.0~alpha508",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 侧边返回第一次更稳：手指往里拉到 8pt 时就让应用提前准备好；第一次没找到返回按钮时，等应用能回答了（最多 1 秒）再试。很久没用后的第一次返回不再报错震动。\n- 侧边返回只用辅助功能接口，去掉了通过通知返回的方式。\n- 连续快速侧边返回不再漏掉：上一页还在切换时，等它停稳再按（页面已停稳就立刻返回，不多等）；被应用吞掉的那次会自动补按。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.1.0~alpha504",
