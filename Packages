@@ -464,22 +464,22 @@ Name: 静默通知
 SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.quietnotify/depiction.json?v=1.0.0
 
 Package: com.moxuan.regionshot
-Version: 0.9.18-roothide
+Version: 0.9.38-roothide
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1380
+Installed-Size: 1416
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.moxuan.regionshot_0.9.18-roothide_iphoneos-arm64e.deb
-Size: 319576
-MD5sum: dfba4bd03a9a406c9e4800f4b6b04c91
-SHA1: 2e99e3ab16b29fb4b72ff1294f03cf28ae6c1816
-SHA256: f124a446dc49e2eb4c4055d81bb32647e08bf98b94dbe94f1a71f706154d0d3f
+Filename: debs/com.moxuan.regionshot_0.9.38-roothide_iphoneos-arm64e.deb
+Size: 328754
+MD5sum: 636ade80d594293891db024553fcd835
+SHA1: 0afd6db4ec81e352fe2d25b2fa110143c15f080a
+SHA256: 023d0c12809c87753f784ba41c739c0a32897efcd67ac47ee5ee178dbcf9f3b8
 Section: Tweaks
 Description: Lightweight floating region screenshots for iOS 15.6.
 Author: moxuan
 Name: RegionShot
-Icon: https://moxuan1121.github.io/moxuan-repo/depictions/regionshot/icon.png
-SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/regionshot/depiction.json
+Icon: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.regionshot/icon.png
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.regionshot/depiction.json?v=0.9.38-roothide
 
 Package: com.moxuan.returntosend
 Version: 0.1.1
