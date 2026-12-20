@@ -1,0 +1,109 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 10,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "进程列表",
+              "url": "https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/screenshots/1.png"
+            },
+            {
+              "accessibilityText": "进程详情",
+              "url": "https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/screenshots/2.png"
+            },
+            {
+              "accessibilityText": "概览",
+              "url": "https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/screenshots/3.png"
+            },
+            {
+              "accessibilityText": "设置",
+              "url": "https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/screenshots/4.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### ProcLens\n\n现代化的进程查看器。进程数据的读取方式参考开源项目 CocoaTop，界面全部重新实现：启动有启动画面，页面切换带过渡动画。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主要功能"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **进程列表**：每个进程显示 CPU、内存、运行状态（前台 / 后台 / 后台挂起 / 已冷冻 / 运行 / 睡眠）和已运行时长；可按 全部 / 应用 / 系统 / 越狱 筛选，按名称、PID、路径或 Bundle ID 搜索。\n- **顶部数据模块**：点按模块即按该项排序，再点一次切换升降序；长按可替换成其他模块（CPU、内存、常驻内存、压缩内存、应用、进程、线程、开机时长），设置会自动保存。\n- **进程详情**：CPU / 内存走势图，基本信息，资源（调度优先级、内存优先级、内存上限、任务角色、后台限流、压缩内存），以及线程、打开的文件、端口、模块；模块显示占用大小，越狱组件按大小排列。\n- **进程操作**：列表左滑可结束或限流；详情页右上角菜单可限流 / 取消限流、结束进程、强制结束。\n- **概览**：整机 CPU 与每个核心的占用，内存构成（联动 / 活跃 / 压缩 / 非活跃 / 空闲）及走势，CPU 占用最高的进程。\n- 可执行文件、模块等路径可直接「在 Filza 中显示」。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用说明"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 列表向下滑动时底栏自动隐藏，向上滑动或回到顶部时重新出现。\n- 「设置」里可调整刷新间隔（默认 1 秒）、是否显示 kernel_task、排序动画、完整路径和主题。切到后台时自动暂停采样。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "注意事项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- CPU 百分比与 CocoaTop 一致，按单个核心计算（一个核心跑满 = 100%），多线程进程可能超过 100%。\n- 「限流」是把进程降为后台优先级，不会暂停进程，可随时取消。\n- App 以 mobile 身份运行，只在读取进程信息时临时切换到 root。\n- 结束系统关键进程可能导致注销或重启，请谨慎操作。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "版本信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "__VERSION__"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "系统",
+          "text": "iOS 15 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Dopamine RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.2.25\n\n- 首个上架版本。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

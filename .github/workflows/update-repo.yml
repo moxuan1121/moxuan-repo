@@ -41,8 +41,13 @@ jobs:
           EOF
           # packages with depictions/<package id>/depiction.src.json get a generated depiction page
           dep_pkgs="$(cd depictions && for d in */; do if [ -f "$d/depiction.src.json" ]; then printf '%s ' "${d%/}"; fi; done)"
-          awk -v RS='' -v ORS='\n\n' -v dep_pkgs="$dep_pkgs" '
-            BEGIN { n = split(dep_pkgs, list, " "); for (i = 1; i <= n; i++) has_dep[list[i]] = 1 }
+          # packages with depictions/<package id>/icon.png get it as their Icon when the deb has none
+          icon_pkgs="$(cd depictions && for d in */; do if [ -f "$d/icon.png" ]; then printf '%s ' "${d%/}"; fi; done)"
+          awk -v RS='' -v ORS='\n\n' -v dep_pkgs="$dep_pkgs" -v icon_pkgs="$icon_pkgs" '
+            BEGIN {
+              n = split(dep_pkgs, list, " "); for (i = 1; i <= n; i++) has_dep[list[i]] = 1
+              n = split(icon_pkgs, list, " "); for (i = 1; i <= n; i++) has_icon[list[i]] = 1
+            }
             {
               fontchange = $0 ~ /(^|\n)Package: com\.moxuan\.fontchange(\n|$)/
               regionshot = $0 ~ /(^|\n)Package: com\.moxuan\.regionshot(\n|$)/
@@ -87,6 +92,8 @@ jobs:
               match($0, /(^|\n)Package:[^\n]*/)
               pkg = substr($0, RSTART, RLENGTH)
               sub(/^\n?Package:[ ]*/, "", pkg)
+              if ((pkg in has_icon) && $0 !~ /(^|\n)Icon:/)
+                $0 = $0 "\nIcon: https://moxuan1121.github.io/moxuan-repo/depictions/" pkg "/icon.png"
               if (pkg in has_dep) {
                 match($0, /(^|\n)Version:[^\n]*/)
                 ver = substr($0, RSTART, RLENGTH)
