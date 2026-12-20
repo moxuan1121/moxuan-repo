@@ -1,0 +1,134 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.3",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "详情",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### RegionShot\n\n截图增强插件：按截图组合键或在状态栏右半边向右滑，冻结当前屏幕，然后框选、标记、钉成悬浮图、长截图、扫码、以图搜图，或交给 AI 分析。主要注入桌面（SpringBoard），分词面板也可在微信、LINE、Sileo 中使用。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "冻结与选区"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 截图组合键或状态栏右半边右滑，冻结屏幕后拖动框选区域，边缘自动吸附。\n- 双击选区内截成悬浮图，双击选区外取消；不选区域点「截屏」即系统原生截图。\n- 菜单按钮：截屏、标记、扫码、图片问答、全屏、历史、复制、保存、微信扫码、网站搜索、长截图等，可在设置里开关、排序，AI 人设也能作为按钮。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "长截图"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 冻结菜单点「长截图」，慢慢上滑页面，自动拼接；点「完成」后整张长图直接存入相册。\n- 自动避开导航栏、底栏、半透明工具栏、回到底部箭头等浮动按钮和滚动条，支持固定背景的聊天页。\n- 跟丢时会提示往回滑一点；最长 6 万像素或 3 分钟。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "悬浮图片与标记"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 选区可钉成悬浮图片，长按菜单可复制、保存、分享、标记、图片问答、网站搜索等。\n- 标记工具包括箭头、放大镜、高亮、文字、马赛克等，支持撤销和双指缩放。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "截图历史"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 自动记录截图，可按数量和容量设上限；可重命名、删除，点开恢复成悬浮图。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "AI"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 支持 OpenAI 兼容服务（如通义千问）：图片问答、文字问答、自定义人设、拍照与附件。\n- 可选联网搜索、模型自带联网、流式输出；保存最近对话，锁屏时可最小化为悬浮球。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "分词与搜索"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 复制文字后出现「分词」按钮，点开选词后可用搜索引擎或 AI 人设（如翻译）处理；搜索引擎可自定义。\n- 网站搜索（以图搜图）：Google 智能镜头、Bing、Yandex，也可添加自定义网站。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "注意事项"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- AI 功能需在设置里填写自己的服务地址、API Key 和模型，图片和文字会发送到该服务。\n- 长截图依赖页面能被正常滚动；底部请等页面停稳再点完成。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "__VERSION__"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "系统",
+     "text": "iOS 15 及以上"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "越狱环境",
+     "text": "Dopamine RootHide"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "更新日志",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "#### 0.9.38\n\n- 新增长截图：冻结菜单「长截图」，滑动自动拼接，完成后直接存相册；避开导航栏、底栏、浮动按钮和滚动条。\n- 截图、复制、保存共用一次编码，更省电；拍照和选图按发送尺寸解码。\n- 分词按钮跳转搜索后，网站搜索弹窗自动关闭。",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
