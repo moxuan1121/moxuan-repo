@@ -393,23 +393,23 @@ Name: Myrtle Minimal Unified
 SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/com.moxuan.myrtleswitcherfix/depiction.json?v=0.5.3.10+m1.4.1.1
 
 Package: com.moxuan.parallelx
-Version: 0.1.0~alpha508
+Version: 0.1.0~alpha511
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 1432
+Installed-Size: 1416
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix, com.moxuan.moxuansplit, com.moxuan.swipeback
-Filename: debs/com.moxuan.parallelx_0.1.0~alpha508_iphoneos-arm64e.deb
-Size: 378096
-MD5sum: 40444ac3c5352bb3cc6efed0c6f79bf8
-SHA1: c9938ceff0246b7b53228a400c40fd2c4c13743e
-SHA256: dd5e4a3f7ca881e265152710a029ee7554d1357f6c3a133cf46d24183a90404c
+Filename: debs/com.moxuan.parallelx_0.1.0~alpha511_iphoneos-arm64e.deb
+Size: 377624
+MD5sum: 8183357602c127486c9f4ebb775e2c58
+SHA1: eda4e0bdb8b86418797e7a6842e0b27d263d9396
+SHA256: 7d7106d1672bb79af7432f7a7ebad2b193f969c8b367733896a1ead9bc19d94d
 Section: Tweaks
 Description: Minimal iOS 15 RootHide floating app window with a Swift side panel.
 Author: moxuan
 Name: ParallelX
 Icon: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/icon.png
-SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json?v=0.1.0~alpha508
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/parallelx/depiction.json?v=0.1.0~alpha511
 
 Package: com.moxuan.processguardian
 Version: 0.1.30~limits
