@@ -19,22 +19,22 @@ Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
 Depends: firmware (>= 15.0)
 
 Package: cn.moxuan.proclens
-Version: 1.2.30
+Version: 1.2.31
 Architecture: iphoneos-arm64e
 Maintainer: moxuan
-Installed-Size: 908
+Installed-Size: 924
 Depends: firmware (>= 15.0)
-Filename: debs/cn.moxuan.proclens_1.2.30_iphoneos-arm64e.deb
-Size: 253418
-MD5sum: 7bf924e084f0933cb39da1d87b84309d
-SHA1: 7b915bba9458f6953e345dd80dc778a189b80c3f
-SHA256: b26a89fa0430086351576c3dd63ac54eb153fbb0bcbc0f3c20510709f1ac3588
+Filename: debs/cn.moxuan.proclens_1.2.31_iphoneos-arm64e.deb
+Size: 257670
+MD5sum: 8dda6e791cb4ff40c77c17a9aab4bb4d
+SHA1: 7dae8ce9a31f50b0e97118bdb87e903d19b1e9ba
+SHA256: 155611904d637671b873194c4ac0370ef15e13e6c2033190d6f60e81afb81592
 Section: Utilities
 Description: 现代化的进程查看器：实时 CPU / 内存、线程、打开的文件、端口与模块，支持结束、限流进程。
 Author: moxuan
 Name: ProcLens
 Icon: https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/icon.png
-SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/depiction.json?v=1.2.30
+SileoDepiction: https://moxuan1121.github.io/moxuan-repo/depictions/cn.moxuan.proclens/depiction.json?v=1.2.31
 
 Package: com.crctdd.dasx
 Version: 0.0.3
